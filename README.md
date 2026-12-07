@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/divyptl/LeetCode/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0460-lfu-cache](https://github.com/divyptl/LeetCode/tree/master/0460-lfu-cache) |
 | [1096-brace-expansion-ii](https://github.com/divyptl/LeetCode/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/divyptl/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/divyptl/LeetCode/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -405,6 +406,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/divyptl/LeetCode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0021-merge-two-sorted-lists](https://github.com/divyptl/LeetCode/tree/master/0021-merge-two-sorted-lists) |
+| [0460-lfu-cache](https://github.com/divyptl/LeetCode/tree/master/0460-lfu-cache) |
 ## Ordered Set
 |  |
 | ------- |
@@ -466,4 +468,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/divyptl/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
+## Design
+|  |
+| ------- |
+| [0460-lfu-cache](https://github.com/divyptl/LeetCode/tree/master/0460-lfu-cache) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0460-lfu-cache](https://github.com/divyptl/LeetCode/tree/master/0460-lfu-cache) |
 <!---LeetCode Topics End-->
